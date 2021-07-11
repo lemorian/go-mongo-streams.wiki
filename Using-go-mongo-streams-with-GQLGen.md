@@ -1,0 +1,1 @@
+# Using go-mongo-streams with GQLGen
